@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لمّة | Lamma</title>
+<meta name="description" content="لمّة تطبيق شات وألعاب مجاني للأصحاب وزمايل الدراسة. Lamma is a free chat and games app for friends and classmates.">
+<style>
+:root{--c:#a0174d;--bg:#fdf3f5;--t:#2a1a20}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--t);line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:2.4rem;margin:.3em 0 0;color:var(--c)}
+h2{margin-top:2em;color:var(--c)}
+.lead{font-size:1.15rem}
+.btn{display:inline-block;background:var(--c);color:#fff;text-decoration:none;padding:.6em 1.4em;border-radius:12px;font-weight:700}
+.btn.alt{background:#fff;color:var(--c);border:2px solid var(--c)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:1em 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid #e6cdd5;background:#fff}
+figure{margin:1em 0}figcaption{font-size:.9rem;opacity:.8}
+.en{direction:ltr;text-align:left;border-top:2px solid #e6cdd5;margin-top:3em;padding-top:1em}
+.shots{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
+.shots figure{flex:1 1 220px;margin:0}
+ul{padding-inline-start:1.2em}
+footer{margin-top:3em;font-size:.9rem;opacity:.8}
+a{color:var(--c)}
+</style>
+</head>
+<body><main>
+<header><span>🇪🇬 عربي | <a href="#en">English</a></span></header>
+
+<section lang="ar" dir="rtl">
+<h1>لمّة</h1>
+<p class="lead">لمّة تطبيق شات وألعاب مجاني للأصحاب وزمايل الدراسة، عمله مطوّر واحد (أحمد صقر) كمشروع برمجة شخصي. مفيش إعلانات ولا دفع ولا مزايا مدفوعة.</p>
+<div class="row">
+<a class="btn" href="https://lamma-chat-3ny.pages.dev">افتح لمّة</a>
+<a class="btn alt" href="https://lamma-chat-3ny.pages.dev/about.html">عن لمّة</a>
+<a class="btn alt" href="https://lamma-chat-3ny.pages.dev/privacy.html">سياسة الخصوصية</a>
+<a class="btn alt" href="https://github.com/ahmedsaakr2007-arch/lamma">الكود على GitHub</a>
+</div>
+<p>الصفحة دي للتعريف بالمشروع بس. التطبيق نفسه محتاج حساب عشان تدخله.</p>
+
+<h2>بيعمل إيه</h2>
+<ul>
+<li>محادثات فردية وجروبات بالنص والصور والرسائل الصوتية والملفات.</li>
+<li>ألعاب تلعبها جوه المحادثة مع صاحبك أو الجروب.</li>
+<li>عربي وإنجليزي، اتجاه من اليمين لليسار، وضع فاتح وغامق وثلاث ألوان.</li>
+<li>شغال في المتصفح والمحادثات متزامنة، ونسخة أندرويد لسه بتتجرّب.</li>
+</ul>
+
+<h2>اتعمل إزاي</h2>
+<p>Flutter (ويب وأندرويد)، وSupabase (قاعدة بيانات وتسجيل دخول بصلاحيات على مستوى الصف ولحظي وتخزين ملفات)، وCloudflare Pages للاستضافة.</p>
+
+<h2>صور</h2>
+<div class="shots">
+<figure><img src="login.png" alt="شاشة الدخول في لمّة" loading="lazy"><figcaption>شاشة الدخول (لقطة حقيقية من التطبيق).</figcaption></figure>
+<figure><img src="games.png" alt="مخطط الألعاب" loading="lazy"><figcaption>مخطط الألعاب من وثائق المشروع.</figcaption></figure>
+<figure><img src="flow.png" alt="مسار الرسالة" loading="lazy"><figcaption>مسار الرسالة، مخطط من وثائق المشروع.</figcaption></figure>
+</div>
+
+<h2>الخصوصية</h2>
+<p>مفيش إعلانات ولا أدوات تتبع، ومبنبيعش بيانات. التفاصيل في <a href="https://lamma-chat-3ny.pages.dev/privacy.html">سياسة الخصوصية</a>.</p>
+</section>
+
+<section id="en" class="en" lang="en" dir="ltr">
+<h1>Lamma</h1>
+<p class="lead">Lamma is a free chat and games app for friends and classmates, built by one developer (Ahmed Sakr) as a personal software project. It has no ads, no payments and no paid features.</p>
+<div class="row">
+<a class="btn" href="https://lamma-chat-3ny.pages.dev">Open Lamma</a>
+<a class="btn alt" href="https://lamma-chat-3ny.pages.dev/about.html">About</a>
+<a class="btn alt" href="https://lamma-chat-3ny.pages.dev/privacy.html">Privacy policy</a>
+<a class="btn alt" href="https://github.com/ahmedsaakr2007-arch/lamma">Source on GitHub</a>
+</div>
+<p>This page only describes the project. The app itself needs an account.</p>
+<h2>What it does</h2>
+<ul>
+<li>One-to-one and group chats with text, photos, voice notes and files.</li>
+<li>Games you can play inside a chat, with a friend or a group.</li>
+<li>Arabic and English, right-to-left layout, light and dark mode, three colour palettes.</li>
+<li>Works in the browser, with chats kept in sync. The Android build is still being tested.</li>
+</ul>
+<h2>How it is built</h2>
+<p>Flutter (web and Android), Supabase (database, sign-in with row-level security, realtime, file storage), and Cloudflare Pages for hosting.</p>
+<h2>Privacy</h2>
+<p>No ads, no tracking tools, no data sold. See the <a href="https://lamma-chat-3ny.pages.dev/privacy.html">privacy policy</a>. The screenshots above are the real sign-in screen and diagrams from the project docs.</p>
+</section>
+<footer>Ahmed Sakr · <a href="https://github.com/ahmedsaakr2007-arch">GitHub</a> · This page has no login, ads or tracking.</footer>
+</main></body></html>
